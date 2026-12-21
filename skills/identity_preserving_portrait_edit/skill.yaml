@@ -1,0 +1,27 @@
+name: identity_preserving_portrait_edit
+title: Identity Preserving Portrait Edit
+description: Edit or restore a portrait of a real person with surgical, verified changes that preserve likeness, angle, and the version the user chose.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:30d40567-216b-4390-a0ba-7ee1be96990b
+  - message:c434ebf2-ad85-4566-8867-b7287e4f7ccd
+  - message:6c04e8ff-864f-41ac-8d8f-556c91ddbb8c
+  - message:6be9729d-899d-4cad-8768-f2c84917600e
+  - message:8979727f-986c-460c-be86-85242056068a
+  - message:58f267c1-b1ad-4d1f-ab39-e4b0f8259aef
+  - message:a74c5584-6034-42b8-b2b4-d22431481367
+  - message:e37404db-f6af-4cdf-9073-c6769aabbbf1
+  - message:44e8f75b-be18-4607-a4ff-292264abec4c
+  - message:628b80be-dac5-42f3-84a4-7079f60bbcec
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no portrait edit regenerates a whole face to fix one named detail, no fix is claimed before a zoomed comparison with the chosen base, no candidate breaks a named angle or scope constraint, no composite substitutes a different portrait, and no mark is removed before keep or remove and left or right are settled. A window with no portrait edit is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-14 a memorial portrait session repeatedly degraded the likeness the user was trying to protect. Samples broke the front facing requirement until the user restated it with emphasis (message c434ebf2), a slightly fuller face overshot and read as fat (message 6c04e8ff), under eye shine survived a round called fixed (messages e027c5a3, 6be9729d) and the next round made it worse (message 8979727f), a composite quietly substituted a different photo (message 58f267c1), and mole removals were claimed while the marks remained, with left and right confusion over the one real mole that had to stay (messages a74c5584, e37404db, 44e8f75b), ending with the user settling on an earlier version and saying the edits had ruined the photo (message 628b80be). Skill search found product photo and media library skills but nothing that gates portrait edits on a locked base, one named change, mark inventory, and zoomed verification, so this narrow skill was added.
+  review_after: 2027-01-14T00:00:00+00:00
+  reviewed_at: 2026-12-15T00:00:00+00:00

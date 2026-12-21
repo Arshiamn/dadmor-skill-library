@@ -1,0 +1,28 @@
+name: home_control_manual_guidance
+title: Manual Device Guidance
+description: Extends the home control no-invention rule to guiding the user by hand through their own device when Muse is not invoking it directly.
+category: Home
+include_in_prompt: false
+amends:
+  skill: home_control
+  reviewed_revision: 63b8bc9e4a3f497b1c5e27b2559f3df58da6da7482ccfad0bcae4f9ac1f422be
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-0c3a2dd0-c078-4ce4-b62a-64b31b885944
+  - message:a7858fdc-9bd7-4bcd-b503-77d26c313a17
+  - message:assistant-msg-9bfa23fa-3cd1-4e3a-904d-5346deb73b6c
+  - message:a8c89336-574d-468e-b775-750b0bf35ccb
+  - message:3cbd0449-3713-458d-a388-dcd7eb664b0c
+  - message:e664c63e-0bcb-46cd-9f3e-800ac8d77f96
+  - message:assistant-msg-3b04e4d5-3de4-48c1-af38-89424f6a34ca
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, guided manual device troubleshooting turns contain no invented model specific reset or button sequence and no working state is lost to a prescribed move. A window with no such turn is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-10-24 satellite session the assistant prescribed holding both East and West motor buttons for about five seconds as the usual reset, the user followed it and reported the dish moved west without resetting, the previously working signal was then lost, and the assistant retracted the claim as wrong for that motor model. The assistant also first warned against hand pushing the dish and then retracted that warning after the user clarified the move was made with the motor buttons. Home control already forbids inventing a control command for devices Muse invokes, but it does not explicitly cover guiding the user by hand, which is the gap this failure used. This amendment extends that rule to manual guidance, requires exact model identification and manufacturer verification, requires unverified sequences to be labeled as guesses, requires one change at a time with a preserved way back, and adds a stop rule for lost signals and dark work.
+  review_after: 2026-11-23T23:25:57.304533+00:00
+  reviewed_at: 2026-10-24T23:25:57.304533+00:00
+  run_id: sirun_c7d1df794bba4a14b32ee3eb7047ea6c

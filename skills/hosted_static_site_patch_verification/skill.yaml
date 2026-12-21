@@ -1,0 +1,28 @@
+name: hosted_static_site_patch_verification
+title: Hosted Static Site Patch Verification
+description: Verify a patch to an existing hosted static site on the served page before calling it fixed, when the user uploads the files themselves.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d2c8257e
+  - message:226c5fdb
+  - message:b37db86a
+  - message:7bc52335
+  - message:9762d4c
+  - message:32e9dcc4
+  - message:5089270c
+  - message:db6b723a
+  - message:49f80f1d
+  - message:2db3291d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, hosted static site patch turns contain no claim that a change is live or fixed based only on the local package, no reliance on picture fallback after a missing source, and no JavaScript only content presented as present in the served page. A window with no such turn is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-10-27 hosted site work repeatedly treated local package correctness as live correctness. The AVIF assumption was corrected only after Network proof showed only hero-red-velvet.avif returning 404 with no WebP or JPG request (d2c8257e, 226c5fdb, b37db86a). A manifesto sentence was claimed present from site-additions.js, then admitted to be JavaScript only after a user screenshot showed it absent (7bc52335, 9762d4c), leading to the direct HTML patch (32e9dcc4). A server .htaccess fix was lost on FTP re-upload (5089270c, db6b723a) and a folder at 700 blocked the server despite readable files (49f80f1d, 2db3291d). This skill makes served HTML, Network status, dead source removal, package merged config, and folder permission checks the gate before any fixed claim. No existing skill found by search covers this user-uploaded hosted site patch pattern, and the one managed home_control amendment is a different topic and still inside its window, so it is left alone.
+  review_after: 2026-11-26T23:26:01.978245+00:00
+  reviewed_at: 2026-10-27T23:26:01.978245+00:00
+  run_id: sirun_1e5cfa0f947d4cd6ae950153e606c8a1

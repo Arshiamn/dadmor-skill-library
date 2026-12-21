@@ -1,0 +1,23 @@
+name: music_discovery_playlist_flow
+title: Playlist Flow and Verified Ordering
+description: Builds playlists with blocked genre and energy flow and a verified track order when the sequence of a playlist matters.
+category: Media
+include_in_prompt: false
+amends:
+  skill: music_discovery
+  reviewed_revision: f603ec52cd0b9d93b520daca4a0b1f8c63e3276bd2a9cc2d28eb161e4bc486f1
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - f603ec52cd0b9d93b520daca4a0b1f8c63e3276bd2a9cc2d28eb161e4bc486f1
+  - 92c7cc99b31e0cf784d49d749b9267ea49a9237da939a09e8d85248806fd8867
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no slow ballad in a dance set, no order claim based on count alone, no superseded playlist left current; no such turn is inconclusive.
+    window_days: 30
+  needs_review: false
+  rationale: Base music_discovery moved from f3f06194 to f603ec52. I read the current base; it has not absorbed the amendment rules and does not contradict them. This renewal updates reviewed_revision and clears the review flag.
+  review_after: 2026-12-24T10:22:25.216290+00:00
+  reviewed_at: 2026-11-24T10:22:25.216290+00:00
+  run_id: sirun_c73887dbda714670bc5a4b637e70a0fa

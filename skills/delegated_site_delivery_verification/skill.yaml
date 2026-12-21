@@ -1,0 +1,32 @@
+name: delegated_site_delivery_verification
+title: Delegated Site Delivery Verification
+description: Verify a delegated agent site delivery against its source files and the live page on mobile and desktop before approving it for preview or publish.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c65dbd22-7028-4557-b662-c7342024d8c9
+  - message:assistant-msg-01a2626b-2cda-73ac-88bf-4bf84f7e61ad
+  - message:67aa0711-846d-4423-a929-ace9ead8b802
+  - message:172e72e8-4faf-4519-a162-ba9c1d7ba381
+  - message:assistant-msg-afbc051f-5a8f-04c3-d2d3-47c5c71175f6
+  - message:assistant-msg-01a26130-fcda-7f61-9804-44c009637d86
+  - 945c3b5d-5ebd-4ba1-b7c4-26778e5aaabe
+  - message:e10a87d9-5a61-4248-b9d8-bf46e4803771
+  - message:9810b89a-1fba-4eda-87c1-a66bf71536d4
+  - message:3dfe2dd8-187e-4598-83a8-990ae055f5fb
+  - message:7ee357b9-6756-4d0f-8a9b-91a19bcbf141
+  - message:ab990561-04c0-4895-92b7-d45b20d1155d
+  - message:24b685bc-6dbc-4e48-b37b-556f9f9559c2
+  - message:2f5625ae-983a-4c3a-b327-0f51f058e879
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no landing or push happens to a protected or deploy branch without an instruction naming that landing, no staged branch built on a superseded head is pushed, no deploy is called down or stuck from this machine path alone, and no visual fix is called done without a live check at mobile and desktop widths in both modes at the extreme animated state, with no user screenshot explained away as cache or a decorative effect before that check. A window with no shared-repository landing or visual fix is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: A soft go-ahead to do pushes whenever needed was read as an instruction to land two branches into a collaborator-owned branch immediately, and the user stopped it and restated that the branch stays untouched (messages c65dbd22, 67aa0711). Collaborator pushes repeatedly moved branch heads mid-merge and invalidated staged deploy branches, and a scheduled deploy check failed on this machine network path while the site served elsewhere (945c3b5d). On 2026-12-12 the user repeatedly caught a square logo frame on mobile and desktop, broken estimator form buttons, and rewritten FAQ text absent even in an incognito tab, after fixes had been called done and the remaining line was explained as a scanline and the missing text as deploy timing or cache (messages e10a87d9, 9810b89a, 3dfe2dd8, 7ee357b9, ab990561, 24b685bc, 2f5625ae). Source-file checks alone cover neither landing gates in a shared repository nor live visual state across widths, modes, and maximum glow, so this skill gates all three. Skill search found no existing landing or protected-branch skill, and the hosted patch skill covers served-page checks after a user upload, not branch landing or delegated delivery.
+  review_after: 2027-01-13T00:07:00+00:00
+  reviewed_at: 2026-12-14T00:07:00+00:00
+  run_id: sirun_dc26a9c1706041c79840d92a9ee24b07

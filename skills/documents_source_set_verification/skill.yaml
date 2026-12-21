@@ -1,0 +1,29 @@
+name: documents_source_set_verification
+title: Source Set Verification for Documents
+description: Verify presenter name, order, completeness, terminology and filenames across a document or presentation set in several formats and retained versions before calling it done.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:21524953-6a35-45c4-b948-f6b9eb6ed511
+  - message:2536ee30-88e1-4270-a88b-4b4264cb2668
+  - message:aca592dd-90d6-404d-b9fe-8710a7e122b2
+  - message:c9164bfc-e0ab-4e91-8af7-c8bf18fba48c
+  - message:13615f4f-635b-4b9f-956f-e1d4f9fa7746
+  - message:28fea395-bca5-4b4264cb2668
+  - message:37a10c18-cfc0-40f0-8d2b-04b715f9c554
+  - message:821429df-d9fc-4601-a202-eda775ef1360
+  - message:6a1c99e2-1f6e-45b6-8566-7d81ec65a263
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no unified multi-source document set is delivered with a guessed order presented as settled, a silently omitted appendix or numbered list, or a rename claimed done while filename, cover, internal title or slide title still carries the old term, no deck ships under the requester name when someone else presents it, a name change reaches every retained version including the earlier one, and no user has to repeat a filename fix. A window with no such set is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-15 a unified presentation from two papers guessed the source order and the user reversed it (message 2536ee30). A terminology change then needed the filename fix repeated twice after it was claimed done (messages c9164bfc and 13615f4f), and a later check found the slide internal title still mismatched. Technical appendix material had been omitted silently and was disclosed only when the user asked whether anything was missing (message 28fea395), after which the user asked for it to be added (message 37a10c18). The documents base skill covers format choice, evidence and checking consequential names, but not order assumptions, omission disclosure, or filename, cover and internal title as one verified surface across a multi-format set, so this amendment adds that gate. On 2026-12-20 a Japanese clothing presentation shipped in two versions under the requester name before he corrected the presenter to someone else (message 821429df), and the earlier version then needed its own separate request to fix and resend, so the amendment now confirms the cover name before building and applies a name change to every retained version.
+  review_after: 2027-01-20T00:00:00+00:00
+  reviewed_at: 2026-12-21T00:00:00+00:00

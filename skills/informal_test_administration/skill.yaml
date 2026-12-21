@@ -1,0 +1,25 @@
+name: informal_test_administration
+title: Informal Test Administration
+description: Run a live informal IQ, aptitude or screening test question by question with a checked answer key, the exact test the person named, and a score that never claims more than the items support.
+category: Health and fitness
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:4890fa65-2cb3-4980-bfa0-e5d9c537cf2a
+  - message:b9fb5748-4b9f-4f2c-8dbd-7b5ff0d373df
+  - message:ed9c4c59-6882-4b51-9fee-744247c2db7b
+  - message:26471cb5-6b65-418e-820d-96e7f222c813
+  - message:3015e22d-5943-4a55-a7ce-799805945d6c
+  - message:38c00154-ea2c-435c-99a1-c2fbd9db4928
+  - message:78c5b3eb-cc86-460c-8f00-31d30b772ed2
+  - message:bc529e1e-b60c-42a5-96b9-461da0e5468e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no live informal test asks a question with no correct option or two defensible answers, no wrong answer is marked correct in the moment, no similar sounding test name is carried on after the person corrects it, and no screening or short IQ result is presented as a diagnosis, a percentage of a condition, or a precise IQ. A window with no live test is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-20 a live voice IQ test asked a syllogism whose correct option was absent and marked a wrong answer correct until the test taker caught it (message 4890fa65), then marked two more wrong answers correct in the moment (messages ed9c4c59 and 3015e22d) and asked an odd one out with two defensible answers (message 26471cb5). The final account admitted questions 2, 5 and 9 were flawed and question 6 ambiguous, leaving six sound items. The person then asked for an autism test and it was heard as Otis repeatedly, an IQ style opposite question was started under that name (messages 38c00154 and 78c5b3eb), and only after a demand to check websites for the real international test (message bc529e1e) did a simplified AQ-10 style screening run, correctly reported as about 5 of 10, not a percentage, below the 6 of 10 referral threshold and not standard wording. Skill search found form design and health review skills but none for administering a live test with a prechecked key, exact test name confirmation and honest scoring limits, so this narrow skill was added.
+  review_after: 2027-01-20T00:00:00+00:00
+  reviewed_at: 2026-12-21T00:00:00+00:00
