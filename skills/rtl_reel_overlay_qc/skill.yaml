@@ -1,0 +1,27 @@
+name: rtl_reel_overlay_qc
+title: RTL Reel Overlay QC
+description: Check Persian or other RTL on-screen text against the audio and in frames, plus pacing, watermark size and real product screens, before sending a short vertical or demo video.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:cb7eb10b-39cf-4d14-80bb-b1a7b416adee
+  - message:269270d5-e2f5-460d-9f51-31d4c1b4c7b4
+  - message:4c9f97b8-d981-4ae6-9e40-084be2fdc3a7
+  - message:dfaba80c-2d86-4777-a910-3b02ca57e195
+  - message:d9ef4877-ecd9-4d37-8c69-6853f0c669e5
+  - message:assistant-msg-0ec55e2b-838b-7f83-7abf-e9d017a83dcd
+  - message:e253415d-f57e-4a4c-803f-1a22f88c9879
+  - message:190c3dc6-cf32-4e0c-b58e-20870d366c11
+  - message:dab17949-fdb8-49f0-934f-053125197028
+  - message:9661e3d7-66f1-4d4d-a30f-81483d4c841f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no RTL reel is sent with garbled, repeated, or misplaced on-screen text, an oversized text background box, a stray mark on the wordmark, or pauses the user has to flag, every sent reel was checked in extracted frames against the script first, and no demo reel ships placeholder cover art instead of real captured product screens or asks the user to supply the screenshot. No subtitle ships with a word the user has to correct against the audio, and no watermark needs a repeated smaller and closer correction. A window with no RTL reel is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-13 a reel render went out with long pauses and on-screen texts that were wrong, misplaced, or repeated, and the user asked for a recheck and fix (message 269270d5). The re-render still had garbled texts and a stray green dot on the wordmark (message 4c9f97b8), and the text background box was oversized and the font and colour needed work (message dfaba80c). Skill search found caption generation and general short-form editing skills, but none that gates an RTL overlay render on reading every string in extracted frames against the script, so this narrow QC skill was added. On 2026-12-15 the first shop demo reel shipped with clay cover art in the middle scenes instead of real template screenshots and asked the user to supply a screenshot (message assistant-msg-0ec55e2b). A same evening correction ran the template, captured real catalogue, product and order tracking screens, and rebuilt it. The skill now also gates demo reels on capturing the real product screens yourself and never shipping placeholder scenes as the deliverable. On 2026-12-16 a subtitled edit shipped with three words wrong against the audio, including a doubled letter, a sound alike word and a wrong final interjection that also needed its stretch kept (messages e253415d and 190c3dc6), which frame checks against the script cannot catch because the script itself was wrong. The watermark then needed two repeated smaller and closer corrections (messages dab17949 and 9661e3d7). The skill now gates subtitles on transcript against audio checks and watermark size as a measured share of frame width with halving steps.
+  review_after: 2027-01-16T00:00:00+00:00
+  reviewed_at: 2026-12-17T00:00:00+00:00

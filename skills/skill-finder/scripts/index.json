@@ -1,0 +1,1053 @@
+{
+ "source": "milad-ahmd/agent-skills",
+ "count": 95,
+ "skills": [
+  {
+   "name": "a11y-fixer",
+   "emoji": "♿",
+   "tagline": "Scan HTML, JSX, Vue and Svelte for WCAG 2.2 failures, then fix them",
+   "category": "Frontend",
+   "description": "Fixes WCAG 2.2 AA issues in UI components (alt text, labels, contrast, ARIA, nameless buttons, keyboard, focus). Use when asked for an accessibility audit, a11y fixes, WCAG compliance, keyboard-only or screen-reader support, or an a11y CI check.",
+   "examples": [
+    "Audit this app for accessibility and fix the issues",
+    "Make the signup form screen-reader friendly"
+   ]
+  },
+  {
+   "name": "ad-copy-generator",
+   "emoji": "📣",
+   "tagline": "Ad copy for Meta, TikTok, Google and YouTube within each platform's limits, plus an A/B test matrix",
+   "category": "Marketing",
+   "description": "Writes ad copy and creative variations for Meta, TikTok, Google Search, YouTube and LinkedIn ads within platform limits, as an A/B test matrix. Use when asked for ad copy, creatives, ad scripts or headlines, or paid-social or PPC campaign text.",
+   "examples": [
+    "Write Meta ads for my product",
+    "Create Google RSA headlines for this landing page"
+   ]
+  },
+  {
+   "name": "agent-guardrails",
+   "emoji": "🚧",
+   "tagline": "A tested hook that stops your agent force pushing main, rm -rf outside the project, reading .env or curl | bash",
+   "category": "Security & Maintenance",
+   "description": "Installs a tested Claude Code PreToolUse hook blocking destructive agent commands (force push to main, rm -rf, reading .env, DROP TABLE). Use when asked for guardrails or safety hooks, to block dangerous commands, or protect main from the agent.",
+   "examples": [
+    "Stop Claude Code from force pushing to main",
+    "Add guardrails so the agent can't rm -rf or cat my .env"
+   ]
+  },
+  {
+   "name": "agent-memory-keeper",
+   "emoji": "🧠",
+   "tagline": "Project memory (MEMORY.md) plus session handoffs (HANDOFF.md) so the next session picks up where this one stopped",
+   "category": "Agent Productivity",
+   "description": "Keeps an agent's memory across sessions in MEMORY.md and HANDOFF.md. Use when the user says \"remember this\", \"what do you remember\", \"don't forget\", \"forget that\", \"write a handoff\" or \"pick up where we left off\", or switches sessions.",
+   "examples": [
+    "Remember that we use pnpm, not npm",
+    "Write a handoff, I'm running out of context"
+   ]
+  },
+  {
+   "name": "agent-wrapped",
+   "emoji": "🤖",
+   "tagline": "Your year with AI coding agents from local Claude Code and Codex logs, as a shareable card",
+   "category": "Fun & Viral",
+   "description": "Turns Claude Code and Codex session logs into a Wrapped-style card of work with AI agents: prompts, tools, tokens, models. Use when someone wants a Claude Code wrapped, their year with AI coding agents, or Codex usage stats.",
+   "examples": [
+    "Make me a Wrapped for my Claude Code year",
+    "How many hours did I spend with coding agents this year"
+   ]
+  },
+  {
+   "name": "ai-code-census",
+   "emoji": "🧬",
+   "tagline": "How much of a repo came from disclosed AI coding agents, from git trailers and blame, as a card",
+   "category": "Fun & Viral",
+   "description": "Measures how much of a repo came from disclosed AI coding agents (Co-authored-by trailers, Copilot, Devin or Claude bot commits) via git blame, with a shareable card. Use when asked what share of the code is AI-assisted or AI-generated.",
+   "examples": [
+    "How much of this repo was written with AI",
+    "What share of our code is AI-assisted"
+   ]
+  },
+  {
+   "name": "ai-slop-detector",
+   "emoji": "🧹",
+   "tagline": "Score text for AI-sounding writing and rewrite it to sound human, keeping the author's voice",
+   "category": "Writing",
+   "description": "Finds AI-sounding writing (\"delve\", \"not just X, it's Y\", em-dash overload, sycophancy) and rewrites it to sound human in the author's voice. Use when asked to humanize text, de-slop a draft, or check if writing sounds robotic or ChatGPT-written.",
+   "examples": [
+    "De-slop this blog post",
+    "Does this sound like AI? Make it sound human"
+   ]
+  },
+  {
+   "name": "api-auth-auditor",
+   "emoji": "🛂",
+   "tagline": "Map every API route's auth, roles and rate limits, then flag anonymous writes, IDOR and unthrottled logins",
+   "category": "Security & Maintenance",
+   "description": "Maps every API endpoint's auth, roles and rate limits, then flags broken access control (anonymous writes, IDOR fetching another user's record by id, missing role checks, unthrottled login/OTP). Use when auditing endpoint authorization pre-release.",
+   "examples": [
+    "Which API endpoints have no auth",
+    "Check our API for IDOR before release"
+   ]
+  },
+  {
+   "name": "api-to-sdk",
+   "emoji": "🔌",
+   "tagline": "Typed, idiomatic client SDK from an OpenAPI spec or your backend routes",
+   "category": "Backend & Data",
+   "description": "Generates a typed client SDK (TypeScript, Python, Go or Dart) from an OpenAPI spec, Postman collection or backend routes, with retries and pagination. Use when the user asks for an API client, SDK or typed fetch layer, or to wrap a REST API.",
+   "examples": [
+    "Generate a TypeScript SDK from openapi.yaml",
+    "Create a typed client for our API"
+   ]
+  },
+  {
+   "name": "app-store-optimizer",
+   "emoji": "📱",
+   "tagline": "App Store and Google Play ASO: keywords, titles, screenshot captions, review replies, A/B tests",
+   "category": "Growth",
+   "description": "Optimizes Apple App Store and Google Play listings (keywords, title, subtitle, descriptions, screenshot captions, review replies). Use when asked to improve an app store listing, ASO, app keywords or screenshots, or reply to app reviews.",
+   "examples": [
+    "Optimize my App Store listing",
+    "Write Google Play short descriptions for my app"
+   ]
+  },
+  {
+   "name": "architecture-doctor",
+   "emoji": "🏛️",
+   "tagline": "Ranks coupling, cycles, god files and hidden coupling by git churn, then plans small safe refactors",
+   "category": "Refactoring",
+   "description": "Finds costly architecture problems (coupling, cycles, god files, layering) and proposes small refactors. Use when asked what to refactor first, to untangle spaghetti or circular dependencies, split a god class, fix wrong-way imports or tech debt.",
+   "examples": [
+    "Our backend is spaghetti, what should we refactor first?",
+    "Find circular dependencies and wrong-way layer imports in src/"
+   ]
+  },
+  {
+   "name": "brand-voice-guide",
+   "emoji": "🎨",
+   "tagline": "A brand voice, positioning and personas guide, then rewrites copy on-brand",
+   "category": "Marketing",
+   "description": "Creates a brand voice guide (positioning, personas, tone, do and don't words) from existing copy, then rewrites content on-brand. Use when asked to define a brand voice or tone, messaging, positioning or personas, or make copy, ads, emails and replies sound like one brand.",
+   "examples": [
+    "Create a brand voice guide from our website",
+    "Make this post sound like our brand"
+   ]
+  },
+  {
+   "name": "bug-detective",
+   "emoji": "🕵️",
+   "tagline": "Debug by reproducing first, logging hypotheses and auto-bisecting the commit that broke it",
+   "category": "Testing & Quality",
+   "description": "Debugs with a minimal repro and logged hypotheses, then fixes the root cause. Use when asked to debug code that throws or is wrong, track down a bug, git bisect the commit that broke a test that used to pass, or chase a bug seen only sometimes.",
+   "examples": [
+    "This test passed last week and fails now, find the commit that broke it",
+    "The cart total is sometimes wrong, help me find out why"
+   ]
+  },
+  {
+   "name": "bus-factor",
+   "emoji": "🚌",
+   "tagline": "Finds the code only one person knows, scores your bus factor, and plans the handover",
+   "category": "Fun & Viral",
+   "description": "Measures a repo's bus factor from git blame and history, finds knowledge silos, and plans the handover. Use when asked for the bus or truck factor, which code only one person knows, or what happens if someone leaves or quits.",
+   "examples": [
+    "What's our bus factor?",
+    "Which parts of this repo does only one person understand?"
+   ]
+  },
+  {
+   "name": "changelog-from-git",
+   "emoji": "📝",
+   "tagline": "Polished release notes and CHANGELOG entries from git history",
+   "category": "Git & Workflow",
+   "description": "Turns git commits into release notes people can read and CHANGELOG entries, grouped by impact, with a SemVer bump. Use when the user asks for release notes, a changelog, \"what's new\" or \"what changed since vX\", or a GitHub release draft.",
+   "examples": [
+    "Write release notes since the last tag",
+    "Draft the GitHub release for v2.0"
+   ]
+  },
+  {
+   "name": "claude-md-doctor",
+   "emoji": "🩺",
+   "tagline": "Lint CLAUDE.md and AGENTS.md for token cost, dead paths, duplicates, contradictions and fluff, then rewrite it tighter",
+   "category": "Agent Productivity",
+   "description": "Trims CLAUDE.md, AGENTS.md and Cursor or Copilot rules files by token cost per turn, dead paths, and duplicate, contradictory or vague rules. Use when instruction files grow long or get ignored, or for a context diet.",
+   "examples": [
+    "Audit my CLAUDE.md",
+    "Why is my AGENTS.md so long"
+   ]
+  },
+  {
+   "name": "code-rings",
+   "emoji": "🌳",
+   "tagline": "Your codebase as tree rings: how old the surviving code is, by year, as an image to post",
+   "category": "Fun & Viral",
+   "description": "Draws a repo as tree rings, one ring per year of code still alive at HEAD, each as thick as its share of lines by last-touched date, in an SVG image to post. Use when asked how old a codebase is, how much is legacy, or for a code age chart.",
+   "examples": [
+    "How old is this codebase",
+    "Draw this repo as tree rings"
+   ]
+  },
+  {
+   "name": "code-vuln-hunter",
+   "emoji": "🪲",
+   "tagline": "Find injectable code (SQL, command, eval, SSRF, XSS, unsafe deserialization) before merge, with fixes and a SARIF CI gate",
+   "category": "Security & Maintenance",
+   "description": "Hunts injectable code (SQL or command injection, eval, unsafe deserialization, SSRF, XSS, open redirect, TLS checks off) in Python, JS/TS, C#, Java, PHP and Go, with exploit and fix. Use when asked for a SAST scan or to block insecure code in CI.",
+   "examples": [
+    "Scan this repo for security vulnerabilities",
+    "Block SQL injection in our PRs"
+   ]
+  },
+  {
+   "name": "codebase-explainer",
+   "emoji": "🗺️",
+   "tagline": "Onboarding guide built from a real import graph: entry points, hubs, cycles, Mermaid and an interactive map",
+   "category": "Documentation",
+   "description": "Explains an unfamiliar repo from its import graph, with architecture overview, request flow, risky files and Mermaid or interactive diagrams. Use when asked to explain a codebase, onboard to a cloned repo, map modules, or \"where do I start?\"",
+   "examples": [
+    "Explain this codebase",
+    "Map how the modules in this repo depend on each other"
+   ]
+  },
+  {
+   "name": "codebase-time-machine",
+   "emoji": "⏳",
+   "tagline": "The story of your repo from git history, as a documentary: eras, cast, plot twists, cursed files",
+   "category": "Fun & Viral",
+   "description": "Tells a repo's story from its git history as a documentary, with eras, contributors, plot twists and cursed files. Use when asked for a repo's history, story or timeline, how a project evolved, which files are cursed, or \"who built what and when\".",
+   "examples": [
+    "Tell me the story of this codebase",
+    "Who built what in this repo, and when?"
+   ]
+  },
+  {
+   "name": "codebase-valuation",
+   "emoji": "💰",
+   "tagline": "What a repo would cost to build from scratch (COCOMO), next to what git shows really happened",
+   "category": "Fun & Viral",
+   "description": "Estimates what a codebase would cost to build from scratch with COCOMO, honestly caveated, plus a shareable card. Use when asked what a repo would cost to build or rewrite, what it's worth, the team and time a rewrite needs, or lines of code.",
+   "examples": [
+    "How much would this repo cost to build from scratch?",
+    "Make a cost-to-build card for my README"
+   ]
+  },
+  {
+   "name": "commit-craft",
+   "emoji": "🧱",
+   "tagline": "Turn messy changes into clean, atomic commits in your repo's own style",
+   "category": "Git & Workflow",
+   "description": "Turns messy working-tree changes into clean, atomic commits in the repo's message style or Conventional Commits. Use when asked to commit, write or lint a commit message for staged changes, split changes into commits, or tidy history before a PR.",
+   "examples": [
+    "Commit my changes",
+    "Split these changes into clean commits"
+   ]
+  },
+  {
+   "name": "commit-roast",
+   "emoji": "🪵",
+   "tagline": "Roast a repo's commit history with real numbers, then get commit rules that fix what it does wrong",
+   "category": "Fun & Viral",
+   "description": "Roasts a repo's git log with a hygiene score, then turns bad habits into message rules. Use when asked to roast our commits, how bad the commit messages are, to count wip or asdf messages, check Conventional Commits use, or add a commit-msg hook.",
+   "examples": [
+    "Roast our commit history",
+    "How bad are the commit messages in this repo?"
+   ]
+  },
+  {
+   "name": "competitor-spy",
+   "emoji": "🕵️",
+   "tagline": "Competitor analysis of pricing, messaging, socials, ads and reviews, with a SWOT and opportunities",
+   "category": "Marketing",
+   "description": "Compares rivals' pricing, social media, ads and customer reviews, with a SWOT. Use when asked for a competitive analysis, to analyze competitors, see which ads rivals run or what they charge, find market gaps, see who else does this, or stand out from rival brands.",
+   "examples": [
+    "Analyze my top 3 competitors",
+    "Find gaps in our competitors' marketing"
+   ]
+  },
+  {
+   "name": "content-repurposer",
+   "emoji": "♻️",
+   "tagline": "One video or podcast into 15+ posts: Shorts, Reels, threads, LinkedIn, carousel, newsletter",
+   "category": "Marketing",
+   "description": "Turns one long piece (video, podcast, blog post, webinar, talk) into clips, threads, posts, carousels and a newsletter. Use when asked to repurpose, recycle or atomize content, or get more mileage out of a video, podcast, article or talk.",
+   "examples": [
+    "Repurpose this transcript into social posts",
+    "Turn my latest video into a content pack"
+   ]
+  },
+  {
+   "name": "copy-paste-detector",
+   "emoji": "👯",
+   "tagline": "Finds copy-pasted code, groups it into clone families, flags drifted copies and merges only the real ones",
+   "category": "Refactoring",
+   "description": "Finds duplicated code, groups clone families and extracts real duplicates into shared helpers. Use when asked to find copy-pasted, duplicate or repeated code or functions, detect clones, check how DRY a codebase is, or gate duplication in CI.",
+   "examples": [
+    "Find duplicated code in this repo and tell me which copies are worth merging",
+    "Add a CI check that fails if duplicate code goes above 5%"
+   ]
+  },
+  {
+   "name": "cost-cutter",
+   "emoji": "💸",
+   "tagline": "Cut cloud, SaaS and LLM API bills with dollar estimates, effort, risk and exact fixes",
+   "category": "DevOps",
+   "description": "Cuts cloud and SaaS spend (AWS, GCP, Vercel, OpenAI and other LLM APIs) from billing exports and infra code. Use when asked to reduce cloud or LLM API costs or overages, find waste in a bill or Terraform, or why the bill is so high.",
+   "examples": [
+    "Why is our AWS bill so high?",
+    "Cut our OpenAI API costs"
+   ]
+  },
+  {
+   "name": "dead-code-funeral",
+   "emoji": "🪦",
+   "tagline": "Finds unused files, functions and exports, writes obituaries from git history, deletes only what you approve",
+   "category": "Fun & Viral",
+   "description": "Finds dead code (unused files, functions and exports), holds a funeral with a gravestone card, and deletes only what the user approves. Use when asked to find dead code, never-imported files, what is safe to delete, or to clean up legacy code.",
+   "examples": [
+    "Find dead code in this repo",
+    "What can I safely delete from this project?"
+   ]
+  },
+  {
+   "name": "demo-recorder",
+   "emoji": "🎬",
+   "tagline": "Record a real demo GIF or video of your CLI or web app for the README and launch posts",
+   "category": "Growth",
+   "description": "Records a real demo GIF or video of a CLI (VHS tape) or a web app's signup flow (Playwright), sized for a README. Use when asked to record, update or re-shoot a demo GIF, terminal or screen recording, or screencast, or shrink a README gif.",
+   "examples": [
+    "Make a demo GIF of this CLI for the README",
+    "Record the signup flow as a short video"
+   ]
+  },
+  {
+   "name": "dependency-doctor",
+   "emoji": "🩺",
+   "tagline": "Audit vulnerable, outdated and unused packages with a safe upgrade plan",
+   "category": "Security & Maintenance",
+   "description": "Audits dependencies for vulnerable, outdated or unused packages and imports not listed in package.json or go.mod, and plans safe upgrades. Use when asked to update dependencies, fix npm or pip audit warnings, sort Dependabot PRs, or sync a lockfile.",
+   "examples": [
+    "Check my dependencies",
+    "Plan the upgrade to React 19"
+   ]
+  },
+  {
+   "name": "dependency-weigh-in",
+   "emoji": "⚖️",
+   "tagline": "Weigh node_modules, venvs and Go modules in floppy disks and Doom copies, then find what to slim",
+   "category": "Fun & Viral",
+   "description": "Weighs installed dependencies on disk (node_modules, venv, Go modules), finds the heaviest packages and what pulls them in, with a meme-worthy card. Use when asked how big node_modules or a venv is, which package eats disk space, or to slim installs.",
+   "examples": [
+    "How heavy is my node_modules?",
+    "Why is my venv 3 GB and what can I drop?"
+   ]
+  },
+  {
+   "name": "dev-personality",
+   "emoji": "🧠",
+   "tagline": "Your 4-letter coding-style type from your real code and commits, with a shareable card",
+   "category": "Fun & Viral",
+   "description": "Gives a developer a 4-letter coding-style type (Tidy/Chaotic, Documenter/Silent, Guarded/Wild, Early/Night) computed from their code and git history, with a shareable card. Use when asked what kind of coder they are or for a dev personality type.",
+   "examples": [
+    "What kind of developer am I",
+    "Give me my dev personality type"
+   ]
+  },
+  {
+   "name": "dev-wrapped",
+   "emoji": "🎁",
+   "tagline": "Your year in code from your own git history: streaks, hours, languages, an archetype and a shareable card",
+   "category": "Fun & Viral",
+   "description": "Builds a Spotify Wrapped-style year in review of the user's coding from local git history (streaks, time of day, top languages) with a shareable card. Use when asked for a GitHub or git wrapped, their year in code, yearly commit stats, or a recap.",
+   "examples": [
+    "Make me a Spotify Wrapped for my code this year",
+    "How many commits did I make in 2026 and when do I code?"
+   ]
+  },
+  {
+   "name": "distinctive-frontend",
+   "emoji": "🎨",
+   "tagline": "Build a new UI with a committed design direction, and flag the generic AI look in the code",
+   "category": "Frontend",
+   "description": "Commits to a bold visual direction before building a new frontend (type pairing, palette, signature detail), then flags the default AI look in the code. Use when starting a new page, app or site that shouldn't look like a stock template.",
+   "examples": [
+    "Design a landing page that doesn't look AI-made",
+    "Check this UI for the generic AI look"
+   ]
+  },
+  {
+   "name": "dockerize-anything",
+   "emoji": "🐳",
+   "tagline": "Detect your stack, lint your Dockerfile, then write a small, secure one",
+   "category": "DevOps",
+   "description": "Writes a small, secure Dockerfile, .dockerignore and docker-compose.yml for any stack, then builds and verifies the image. Use when the user asks to dockerize, containerize, add Docker or compose, review a Dockerfile, or make an image smaller.",
+   "examples": [
+    "Dockerize this project",
+    "Make my Docker image smaller"
+   ]
+  },
+  {
+   "name": "domain-modeler",
+   "emoji": "📖",
+   "tagline": "Glossary, aggregates, bounded contexts and events grounded in your code's real names; flags synonym drift",
+   "category": "Backend & Data",
+   "description": "Builds a domain model from the code and the user's words, with a GLOSSARY.md (one name per concept) and docs/domain.md (entities, aggregates, bounded contexts). Use when asked for DDD, a ubiquitous language, a glossary, invariants or domain events.",
+   "examples": [
+    "Help me get the domain model right before we build subscriptions",
+    "We call the same person customer, client and user, pick one name"
+   ]
+  },
+  {
+   "name": "durable-agent-workflows",
+   "emoji": "⏪",
+   "tagline": "Resume a crashed Python agent job where it stopped, without re-paying finished model calls",
+   "category": "Backend & Data",
+   "description": "Makes Python AI agent jobs resumable after crashes with the rewindable library, plus human approvals and spend caps. Use when an LLM pipeline, batch job or agent needs checkpoints, a rerun from a step without redoing model calls, or human approval.",
+   "examples": [
+    "Make my research agent resumable after a crash",
+    "Add a human approval before this agent sends the invoice"
+   ]
+  },
+  {
+   "name": "e2e-flow-tester",
+   "emoji": "🎭",
+   "tagline": "Find your app's critical user flows and write Playwright end-to-end tests for them",
+   "category": "Testing & Quality",
+   "description": "Writes Playwright end-to-end tests that click through a web app's critical flows (signup, login, checkout), de-flakes them and adds CI. Use when the user asks for e2e tests, Playwright or Cypress setup, or smoke tests for user journeys.",
+   "examples": [
+    "Write e2e tests for our signup and checkout flows",
+    "Set up Playwright for this Next.js app"
+   ]
+  },
+  {
+   "name": "email-campaign-writer",
+   "emoji": "📧",
+   "tagline": "Welcome, launch, cart and newsletter email sequences with subject-line tests",
+   "category": "Marketing",
+   "description": "Writes marketing emails and automated sequences (welcome, launch, newsletter, abandoned cart, win-back, promos) with subject lines and send timing. Use when asked for marketing emails, newsletters, drip or nurture sequences, or email subject lines.",
+   "examples": [
+    "Write a 5-email welcome sequence",
+    "Write a launch email campaign"
+   ]
+  },
+  {
+   "name": "env-secrets-guard",
+   "emoji": "🔐",
+   "tagline": "Find leaked API keys and secrets before they hit GitHub",
+   "category": "Security & Maintenance",
+   "description": "Scans a repo and its git history for leaked secrets (API keys, tokens, passwords), fixes .gitignore and env handling, and guides key rotation. Use before pushing or open-sourcing, or when asked to check for leaked keys or a committed .env file.",
+   "examples": [
+    "Scan this repo for leaked secrets before I push",
+    "I'm open-sourcing this repo, is it safe?"
+   ]
+  },
+  {
+   "name": "gh-actions-auditor",
+   "emoji": "🛡️",
+   "tagline": "Find pwn requests, script injection and unpinned actions in GitHub Actions, then fix them",
+   "category": "Security & Maintenance",
+   "description": "Audits GitHub Actions workflows for supply-chain and injection risks (unpinned actions, token permissions, pull_request_target, issue titles in run steps) and hardens them. Use when asked to secure or audit .github/workflows or pin actions to SHAs.",
+   "examples": [
+    "Audit our GitHub Actions workflows for security issues",
+    "Pin all our actions to commit SHAs"
+   ]
+  },
+  {
+   "name": "github-portfolio",
+   "emoji": "🌐",
+   "tagline": "One-page portfolio site from your real GitHub repos, honest project write-ups, ready for GitHub Pages",
+   "category": "Growth",
+   "description": "Builds a one-page developer portfolio site from the user's public GitHub repos, ready for GitHub Pages. Use when asked for a portfolio, a personal website or one-pager from their GitHub, a github.io page, or a portfolio link for a CV.",
+   "examples": [
+    "Make me a portfolio site from my GitHub",
+    "Build a github.io page I can link on my CV"
+   ]
+  },
+  {
+   "name": "github-to-resume",
+   "emoji": "📄",
+   "tagline": "Turn your real git history and GitHub activity into resume bullets backed by evidence",
+   "category": "Career",
+   "description": "Turns the user's git commits and public GitHub activity into resume bullets backed by evidence (XYZ form, real counts), a skills list ranked by proof and a one-line summary. Use when mining their repos or commit history for experience bullets.",
+   "examples": [
+    "Write resume bullets from my GitHub",
+    "What did I actually build this year, for my CV"
+   ]
+  },
+  {
+   "name": "hook-generator",
+   "emoji": "🪝",
+   "tagline": "Scroll-stopping hooks for videos, posts, emails and ads, scored and ranked",
+   "category": "Marketing",
+   "description": "Writes scroll-stopping hooks for videos, posts, threads, emails and ads, scored for audience and platform. Use when asked for hooks, opening lines, a stronger first sentence, the first 3 seconds of a video, or how to start a video or post.",
+   "examples": [
+    "Give me hooks for a video about X",
+    "Write 20 opening lines for this LinkedIn post"
+   ]
+  },
+  {
+   "name": "iac-security-check",
+   "emoji": "🏗️",
+   "tagline": "Catch insecure Terraform, Kubernetes, Helm, compose and Dockerfile settings before deploy, with fixed snippets",
+   "category": "Security & Maintenance",
+   "description": "Finds security misconfigurations in infrastructure-as-code pre-deploy (Terraform, Kubernetes, Helm, CloudFormation, compose, Dockerfile) with fixed snippets. Use when asked to audit IaC, harden k8s or Terraform, or find public buckets or open ports.",
+   "examples": [
+    "Audit our Kubernetes manifests for security",
+    "Find public buckets and open ports in our Terraform"
+   ]
+  },
+  {
+   "name": "incident-commander",
+   "emoji": "🚨",
+   "tagline": "Run a production outage from triage to mitigation, status updates and a blameless postmortem",
+   "category": "DevOps",
+   "description": "Runs a production incident from first alert to blameless postmortem, with triage, investigation, rollback and status-page updates. Use when production is down, there's an outage, errors are spiking, the site is slow, or the user needs a postmortem.",
+   "examples": [
+    "Production is down, help me",
+    "Write a postmortem for yesterday's outage"
+   ]
+  },
+  {
+   "name": "influencer-outreach",
+   "emoji": "🤝",
+   "tagline": "Influencer and UGC campaigns: vetting, outreach DMs, briefs and tracking",
+   "category": "Marketing",
+   "description": "Plans creator and influencer campaigns on Instagram, TikTok and YouTube, from vetting and outreach to follow-ups, briefs, rates and disclosure. Use when asked to find or contact influencers, creators or YouTubers, or plan a UGC or sponsored campaign.",
+   "examples": [
+    "Plan a micro-influencer campaign on TikTok",
+    "Write outreach DMs to these creators"
+   ]
+  },
+  {
+   "name": "instagram-growth-manager",
+   "emoji": "📸",
+   "tagline": "Grow and manage Instagram with bio audits, Reels scripts, carousels, captions, hashtags and growth reviews",
+   "category": "Marketing",
+   "description": "Grows an Instagram account with bio and grid audits, Reels, carousel and Story plans, captions, hashtags and Insights reviews. Use when the user asks for Instagram or IG captions, Reels, carousels, hashtags, a bio or grid audit, or more followers.",
+   "examples": [
+    "Audit my Instagram profile and plan next month",
+    "Write 5 Reels scripts for my bakery"
+   ]
+  },
+  {
+   "name": "issue-triage",
+   "emoji": "🏷️",
+   "tagline": "Triages open GitHub issues: duplicates, missing repro info, stale threads, labels and priority, writes on approval",
+   "category": "Git & Workflow",
+   "description": "Triages open GitHub issues like a maintainer, changing nothing without approval. Use when asked to triage issues or a backlog, find duplicates, stale issues or bug reports missing repro steps, or label and prioritise.",
+   "examples": [
+    "Triage the open issues on our repo",
+    "Which bug reports are missing a version or steps to reproduce?"
+   ]
+  },
+  {
+   "name": "job-matcher",
+   "emoji": "🎯",
+   "tagline": "Find real open jobs on Greenhouse, Lever and Ashby boards that fit your resume, with gaps per job",
+   "category": "Career",
+   "description": "Finds real open jobs that fit a resume on companies' Greenhouse, Lever and Ashby boards, ranked with gaps per job. Use when the user is job hunting, asks which openings or companies to target, or wants live job postings matched to their experience.",
+   "examples": [
+    "Find backend jobs that fit my resume",
+    "Which of these companies are hiring for my profile"
+   ]
+  },
+  {
+   "name": "landing-page-roaster",
+   "emoji": "🔥",
+   "tagline": "Honest, funny, scored roast of your landing page plus copy rewrites",
+   "category": "Growth",
+   "description": "Roasts a landing page's copy, UX and conversion from a URL, screenshot or code, with a score and new headlines and CTAs. Use when asked to roast, critique or review a landing page, homepage, pricing page or hero section, or why it isn't converting.",
+   "examples": [
+    "Roast my landing page",
+    "Improve the conversion of our pricing page"
+   ]
+  },
+  {
+   "name": "launch-post-writer",
+   "emoji": "🚀",
+   "tagline": "Turn your repo into an X thread, Show HN, LinkedIn and Reddit launch posts",
+   "category": "Growth",
+   "description": "Writes launch posts for an open-source project or feature from the real repo, such as an X thread, Show HN, Reddit, Product Hunt or dev.to post. Use when asked to announce, launch or promote a repo, release or feature, or write a thread about it.",
+   "examples": [
+    "Write launch posts for this repo",
+    "Write a Show HN post for v1.0"
+   ]
+  },
+  {
+   "name": "meeting-notes-to-tickets",
+   "emoji": "📋",
+   "tagline": "Meeting notes into de-duplicated GitHub, Linear or Jira tickets",
+   "category": "Git & Workflow",
+   "description": "Turns meeting notes, transcripts or Slack threads into de-duplicated GitHub, Linear or Jira tickets with acceptance criteria, owners and priorities. Use when the user pastes notes or a transcript and asks for tasks, issues, tickets or action items.",
+   "examples": [
+    "Turn these meeting notes into GitHub issues",
+    "Create tickets from this transcript"
+   ]
+  },
+  {
+   "name": "meeting-wrapped",
+   "emoji": "📅",
+   "tagline": "Your year in meetings from a calendar export: hours, sync costs, focus time left, as a card",
+   "category": "Fun & Viral",
+   "description": "Recaps a year of .ics calendar exports: hours in meetings, share of the work week, what recurring syncs cost, focus time left, an archetype and a shareable card. Use when someone wants their calendar recapped, time lost to calls, or sync cost.",
+   "examples": [
+    "Wrap up my year in meetings",
+    "How much time did I spend in meetings this year"
+   ]
+  },
+  {
+   "name": "merge-conflict-resolver",
+   "emoji": "🔀",
+   "tagline": "Resolves merge, rebase and cherry-pick conflicts by reading what each side meant, then regenerates lockfiles",
+   "category": "Git & Workflow",
+   "description": "Resolves merge, rebase, cherry-pick and stash pop conflicts by keeping both sides' intent and regenerating lockfiles. Use when the user has merge conflicts, a rebase stopped with CONFLICT, HEAD markers, or must pick ours or theirs.",
+   "examples": [
+    "My rebase stopped with CONFLICT in 4 files, help me fix it",
+    "package-lock.json is conflicted after merging main, what do I do?"
+   ]
+  },
+  {
+   "name": "migration-wizard",
+   "emoji": "🧙",
+   "tagline": "Safe, incremental codebase migrations: JS→TS, Jest→Vitest, Pages→App Router and more",
+   "category": "Refactoring",
+   "description": "Plans and runs large codebase migrations step by step, such as JavaScript→TypeScript, Jest→Vitest, Pages→App Router, Vue 2→3 or CommonJS→ESM, verifying each step. Use when the user asks to migrate, convert, upgrade or port a codebase or module.",
+   "examples": [
+    "Migrate this project from JavaScript to TypeScript",
+    "Move our tests from Jest to Vitest"
+   ]
+  },
+  {
+   "name": "name-checker",
+   "emoji": "🔤",
+   "tagline": "Brainstorm product, library or CLI names and check domains, GitHub, npm, PyPI and crates in seconds",
+   "category": "Founders",
+   "description": "Brainstorms names for a product, library, CLI or app and checks each one's domain, GitHub, npm, PyPI and crates.io availability. Use when asked to name or rename a project, for name ideas, \"is this name taken\", or to compare candidate names.",
+   "examples": [
+    "Find a name for my new CLI and check what's free",
+    "Is \"lumora\" taken on npm and .com?"
+   ]
+  },
+  {
+   "name": "package-vetter",
+   "emoji": "🧪",
+   "tagline": "Vet npm or PyPI packages before install: typosquats, hallucinated names, install scripts, brand-new releases",
+   "category": "Security & Maintenance",
+   "description": "Vets npm or PyPI packages before install: typosquats, hallucinated names, brand-new releases, install scripts, low downloads. Use when an AI suggests a package, before npm or pip install, to ask if one is safe to add, or to gate new deps in a PR.",
+   "examples": [
+    "Is this npm package safe to install",
+    "Check the packages the AI suggested before I install them"
+   ]
+  },
+  {
+   "name": "plan-griller",
+   "emoji": "📐",
+   "tagline": "Grill you on a feature plan against your real code, then write a testable SPEC.md",
+   "category": "Git & Workflow",
+   "description": "Grills the user on a planned feature one question at a time, then writes a SPEC.md with requirements, edge cases and Given/When/Then criteria. Use when the user says \"grill me\" or \"interview me\", wants a plan pressure-tested before coding, or a PRD.",
+   "examples": [
+    "Grill me on this feature before we build it",
+    "Turn this feature request into a spec with acceptance criteria"
+   ]
+  },
+  {
+   "name": "pr-reviewer-pro",
+   "emoji": "🔎",
+   "tagline": "Senior-engineer PR reviews with severity levels, file:line evidence and suggested fixes",
+   "category": "Git & Workflow",
+   "description": "Reviews a PR or branch diff like a senior engineer (correctness, security, performance, naming, missing tests) and can post GitHub review comments. Use when asked to review a pull request, diff or branch, or to \"check my changes before I push\".",
+   "examples": [
+    "Review PR #123",
+    "Review my changes before I push"
+   ]
+  },
+  {
+   "name": "pre-commit-setup",
+   "emoji": "🚦",
+   "tagline": "Fast git hooks from the tools you already use: pre-commit, husky + lint-staged or lefthook, mirrored in CI",
+   "category": "Git & Workflow",
+   "description": "Sets up git pre-commit hooks (not agent hooks) running the project's own formatters, linters and a secret scan on staged files, mirrored in CI. Use when asked for pre-commit hooks, husky and lint-staged, lefthook, or to format or lint on commit.",
+   "examples": [
+    "Set up pre-commit hooks for this repo with ruff",
+    "Add husky and lint-staged so eslint and prettier run on commit"
+   ]
+  },
+  {
+   "name": "prompt-injection-scanner",
+   "emoji": "🪤",
+   "tagline": "Scan skills, CLAUDE.md, hooks and MCP configs for prompt injection and hidden instructions",
+   "category": "Security & Maintenance",
+   "description": "Scans agent config files (CLAUDE.md, skills, plugins, hooks, MCP configs) for prompt injection, hidden Unicode and exfiltration. Use when checking third-party skills or plugins for anything malicious, adding an MCP server, or opening a cloned repo.",
+   "examples": [
+    "Check the skills I just installed for anything malicious",
+    "Is this repo's .claude and .mcp.json safe to trust?"
+   ]
+  },
+  {
+   "name": "readme-glow-up",
+   "emoji": "✨",
+   "tagline": "Audit broken links and anchors, then turn your README into a star magnet",
+   "category": "Documentation",
+   "description": "Rewrites a repo's README into a polished, star-worthy page with badges, a demo section and quickstart, fixing broken links and anchors. Use when asked to improve, rewrite or glow up a README, or make a repo's GitHub front page look professional.",
+   "examples": [
+    "Glow up the README of this repo",
+    "Rewrite my README with badges and a quickstart"
+   ]
+  },
+  {
+   "name": "repo-card",
+   "emoji": "🪪",
+   "tagline": "Build a real-data social preview card (OG image) so your repo link looks good when shared",
+   "category": "Growth",
+   "description": "Makes a 1280x640 social preview card (Open Graph image) for a repo from its real data, with og meta tags. Use when asked for a social preview, OG image, link preview, share image or banner for a repository, or a nicer card when the link is pasted.",
+   "examples": [
+    "Make a social preview image for my repo",
+    "Generate an og:image and meta tags for my project site"
+   ]
+  },
+  {
+   "name": "repo-diet",
+   "emoji": "🥗",
+   "tagline": "Finds why a repo is heavy to clone: biggest blobs in history, committed junk, LFS candidates, a safe slim-down plan",
+   "category": "Fun & Viral",
+   "description": "Finds why a git repo is heavy or slow to clone (big or deleted files bloating history, committed junk, Git LFS candidates) and plans a safe cleanup. Use when asked why the .git folder is so big, to find large files in history, or shrink the repo.",
+   "examples": [
+    "Why is our .git folder 900 MB when the code is 20 MB?",
+    "Someone committed a huge video and deleted it, is it still bloating the repo?"
+   ]
+  },
+  {
+   "name": "repo-tier-list",
+   "emoji": "🏆",
+   "tagline": "Rank every public repo of a GitHub user S to F as a tier-list image, with the cheapest moves up",
+   "category": "Fun & Viral",
+   "description": "Ranks every public repo of a user or org into an S to F tier list image, scored on README, license, CI, tests, recent pushes and stars. Use when asked for a repo tier list, to rank or tier their GitHub repos, or which projects are S tier.",
+   "examples": [
+    "Make a tier list of my GitHub repos",
+    "Which of my repos are S tier"
+   ]
+  },
+  {
+   "name": "resume-diagnoser",
+   "emoji": "🩻",
+   "tagline": "Audit a resume for ATS parsing and recruiter-screen problems, with a script that measures them",
+   "category": "Career",
+   "description": "Audits a resume for ATS parsing and recruiter-screen problems (layout, headings, dates, weak lines, missing signals) and ranks the fixes. Use when the user asks what is wrong or broken in their CV, why it gets auto-rejected, or for an ATS check.",
+   "examples": [
+    "Why is my resume getting rejected",
+    "Check my resume for ATS problems"
+   ]
+  },
+  {
+   "name": "resume-hiring-manager",
+   "emoji": "🎤",
+   "tagline": "A mock interview with a hiring manager built from your resume, scored, with a hire or no-hire verdict",
+   "category": "Career",
+   "description": "Plays the hiring manager in a mock interview built from the candidate's background, with 8 questions, a score after each answer and a hire or no-hire verdict. Use when the user wants to practise or rehearse a job interview.",
+   "examples": [
+    "Interview me for this role",
+    "Run a mock interview based on my resume"
+   ]
+  },
+  {
+   "name": "resume-recruiter",
+   "emoji": "🔎",
+   "tagline": "Find the keywords and skills your resume lacks for a target role, from real job postings",
+   "category": "Career",
+   "description": "Finds the keywords and skills a resume lacks for a target role by ranking terms from current job postings against it. Use when the user asks which keywords, tools or in-demand skills recruiters search for that their CV is missing.",
+   "examples": [
+    "What keywords is my resume missing for this job",
+    "Compare my resume with this job description"
+   ]
+  },
+  {
+   "name": "resume-rewriter",
+   "emoji": "✏️",
+   "tagline": "Rewrite resume bullets in XYZ form without inventing facts, asking you for the missing numbers",
+   "category": "Career",
+   "description": "Rewrites experience bullets in the XYZ form (result, metric, action) without inventing facts, and asks for the numbers it needs. Use when the user asks to rewrite, quantify or strengthen CV bullets or job achievements.",
+   "examples": [
+    "Rewrite my experience bullets",
+    "Make my resume bullets show impact"
+   ]
+  },
+  {
+   "name": "roast-my-code",
+   "emoji": "🌶️",
+   "tagline": "Roast a file or repo with real metrics: complexity, giant functions, naming crimes, then the fix plan and a card",
+   "category": "Fun & Viral",
+   "description": "Roasts a file, folder or function with real metrics (function length, cyclomatic complexity, nesting, magic numbers, naming crimes), crowns its worst function, then plans the fix. Use when asked to roast my code, this file or this function.",
+   "examples": [
+    "Roast my code",
+    "Roast this file"
+   ]
+  },
+  {
+   "name": "roast-my-github",
+   "emoji": "🔥",
+   "tagline": "Get your GitHub profile roasted with real data, then a scorecard and glow-up plan",
+   "category": "Fun & Viral",
+   "description": "Roasts a GitHub profile with humor, then gives useful advice, a scorecard and a glow-up plan. Use when the user asks to roast, rate or improve their GitHub profile or repos, or asks \"what does my GitHub say about me\".",
+   "examples": [
+    "Roast my GitHub: milad-ahmd",
+    "Rate my GitHub profile and tell me what to fix"
+   ]
+  },
+  {
+   "name": "screenshot-to-component",
+   "emoji": "🖼️",
+   "tagline": "Screenshot or mockup to a component built with your design system",
+   "category": "Frontend",
+   "description": "Converts a screenshot, mockup or Figma export into a UI component that reuses the project's design system (React, Vue, SwiftUI, Flutter and more). Use when the user shares an image of a UI and asks to build, code or recreate it.",
+   "examples": [
+    "Build this screenshot as a React component",
+    "Implement this mockup in Flutter"
+   ]
+  },
+  {
+   "name": "seo-blog-writer",
+   "emoji": "✍️",
+   "tagline": "SEO blog posts that rank: intent research, outline, meta tags, FAQ and schema",
+   "category": "Marketing",
+   "description": "Researches and writes helpful, SEO-optimized blog articles with keyword intent, meta description, FAQ and schema. Use when the user asks to write a blog post, article or guide, do SEO content, rank for a keyword on Google, or get blog traffic.",
+   "examples": [
+    "Write an SEO article for 'best budgeting apps'",
+    "Outline a blog post that ranks for X"
+   ]
+  },
+  {
+   "name": "shell-wrapped",
+   "emoji": "🐚",
+   "tagline": "Your terminal year from shell history: top commands, typos, sudo count, with secrets redacted",
+   "category": "Fun & Viral",
+   "description": "Turns zsh, bash or fish history files into terminal habits: top commands, typos like gti, sudo and rm -rf counts, favourite flag, with secrets redacted and a shareable image. Use when asked for shell wrapped, terminal stats, or most-used commands.",
+   "examples": [
+    "Wrap up my terminal history",
+    "What commands do I type the most"
+   ]
+  },
+  {
+   "name": "skill-creator-pro",
+   "emoji": "🛠️",
+   "tagline": "Turn any workflow into a well-written SKILL.md, with a linter to validate it",
+   "category": "Agent Productivity",
+   "description": "Designs and writes new Agent Skills (SKILL.md) from a described workflow, with a trigger description, steps and optional scripts. Use when the user wants to create, write, improve or package a skill, SKILL.md, Claude skill or reusable workflow.",
+   "examples": [
+    "Create a skill for our release process",
+    "Turn this checklist into an agent skill"
+   ]
+  },
+  {
+   "name": "skill-finder",
+   "emoji": "🧭",
+   "tagline": "Describe a task, get the right existing skill with why it fits, and install it only on your OK",
+   "category": "Agent Productivity",
+   "description": "Recommends an existing skill or plugin for a job from this catalog or skills.sh, checking what's installed first. Use first when the user asks \"is there a skill for X\", to find, search or recommend a skill or plugin, or which skills they have.",
+   "examples": [
+    "Is there a skill for turning meeting notes into Jira tickets?",
+    "Find me a skill for Playwright tests and install it"
+   ]
+  },
+  {
+   "name": "skills-doctor",
+   "emoji": "🩺",
+   "tagline": "Audit your installed skills for broken frontmatter, vague triggers, conflicts and leaked secrets",
+   "category": "Agent Productivity",
+   "description": "Audits skills (SKILL.md) for broken frontmatter, vague or overlapping descriptions and missing scripts, and proposes fixes. Use when asked to lint, check, audit or clean up skills or ~/.claude/skills, find overlap, or why a skill isn't triggering.",
+   "examples": [
+    "Check my installed skills",
+    "Why isn't my skill triggering?"
+   ]
+  },
+  {
+   "name": "social-analytics-reporter",
+   "emoji": "📊",
+   "tagline": "Social media analytics exports into a clear report with KPIs, reasons and next actions",
+   "category": "Marketing",
+   "description": "Turns social analytics exports (Instagram Insights, TikTok, YouTube Studio, LinkedIn, X) into a monthly report. Use when asked to analyze or summarize social media performance or KPIs, why numbers dropped, or which posts did best.",
+   "examples": [
+    "Analyze this Instagram Insights export",
+    "Write my monthly social media report"
+   ]
+  },
+  {
+   "name": "social-media-calendar",
+   "emoji": "🗓️",
+   "tagline": "Monthly cross-platform content calendar, exported as CSV for Notion, Sheets, Buffer or Later",
+   "category": "Marketing",
+   "description": "Builds a monthly cross-platform content calendar with themes, post ideas, drafts and posting times, exported as CSV for Notion or Buffer. Use when asked for a content calendar, posting schedule, 30-day social plan, or what to post each day.",
+   "examples": [
+    "Plan my social media calendar for November",
+    "Create a 4-week launch content plan"
+   ]
+  },
+  {
+   "name": "social-media-manager",
+   "emoji": "🧠",
+   "tagline": "One social media manager for LinkedIn, X, Facebook, Pinterest, Threads, Reddit, Telegram, WhatsApp and Google Business Profile: platforms, KPIs, weekly plans",
+   "category": "Social Platforms",
+   "description": "Runs social strategy, KPIs and posting. Use when asked to manage socials, pick platforms, or post, reply or grow a channel or profile on LinkedIn (headline, About), X, Facebook, Pinterest (Pins, boards), Threads, Reddit, Telegram, WhatsApp or Google Business Profile (Maps).",
+   "examples": [
+    "Manage my brand's social media",
+    "Rewrite my LinkedIn headline and About",
+    "Find subreddits where I can share my app",
+    "Optimize my Google Business Profile"
+   ]
+  },
+  {
+   "name": "sql-optimizer",
+   "emoji": "⚡",
+   "tagline": "Explain slow SQL queries and get index and rewrite fixes",
+   "category": "Backend & Data",
+   "description": "Explains slow SQL queries and EXPLAIN plans and suggests rewrites and indexes (PostgreSQL, MySQL, SQLite, ORM N+1). Use when the user shares a slow query or EXPLAIN output, asks why a query or page loads slowly, or wants index advice.",
+   "examples": [
+    "Why is this query slow?",
+    "Find N+1 queries in this API"
+   ]
+  },
+  {
+   "name": "stack-roast",
+   "emoji": "🌶️",
+   "tagline": "Roast a project's tech stack: libraries doing the same job, deprecated picks, mixed lockfiles",
+   "category": "Fun & Viral",
+   "description": "Roasts a project's tech stack with a score for libraries doing the same job, deprecated picks and mixed lockfiles, then says what to merge first. Use when asked to roast our stack, why we ship three date libraries, or which redundant library to drop.",
+   "examples": [
+    "Roast our tech stack",
+    "Do we have two libraries doing the same thing"
+   ]
+  },
+  {
+   "name": "startup-idea-validator",
+   "emoji": "🦈",
+   "tagline": "Stress-test a startup idea with a VC, customer and competitor panel, cheap experiments and a verdict",
+   "category": "Founders",
+   "description": "Stress-tests a startup or product idea with skeptical critique, cheap tests and a Go, Pivot or Kill verdict. Use when the user shares a startup, SaaS or side-project pitch and asks if it's a good business, to poke holes, or how to validate it.",
+   "examples": [
+    "Validate my startup idea: ...",
+    "What could kill this idea?"
+   ]
+  },
+  {
+   "name": "surgical-coder",
+   "emoji": "🔪",
+   "tagline": "Keeps a coding agent's changes small and on-task, and scores each diff for scope creep",
+   "category": "Agent Productivity",
+   "description": "Keeps agent edits surgical for the session (goal, assumptions, done checks, smallest change, receipt) and scores the change for scope creep. Use when the user wants minimal edits, only what's needed, no scope creep or says the agent over-engineers.",
+   "examples": [
+    "Keep your changes minimal",
+    "How much scope creep is in this diff"
+   ]
+  },
+  {
+   "name": "tdd-loop",
+   "emoji": "🔴",
+   "tagline": "One behaviour at a time, red-green-refactor, with a guard that blocks editing or skipping tests to get green",
+   "category": "Testing & Quality",
+   "description": "Runs strict test-driven development one failing test at a time; a guard rejects wrong-reason reds and edited or skipped tests. Use when the user asks for TDD, test-first, red green refactor, or to stop the agent changing tests to pass.",
+   "examples": [
+    "Build the CSV parser test-first, one test at a time",
+    "Do red green refactor and don't touch my tests to make them pass"
+   ]
+  },
+  {
+   "name": "tech-debt-receipt",
+   "emoji": "🧾",
+   "tagline": "Every TODO, FIXME, hack and lint suppression, aged with git blame and printed as a receipt, plus a payoff plan",
+   "category": "Fun & Viral",
+   "description": "Prints a repo's tech debt as a receipt of TODO, FIXME, HACK, temporary-workaround and lint-suppression comments aged by git blame. Use when asked to count or age TODOs, audit eslint-disable or noqa, pick hacks to fix first, or fail CI as debt grows.",
+   "examples": [
+    "Print our tech debt as a receipt",
+    "Which TODOs and eslint-disables should we fix first?"
+   ]
+  },
+  {
+   "name": "terse-mode",
+   "emoji": "✂️",
+   "tagline": "Shorter, denser agent replies that never cut code, commands, numbers or safety warnings",
+   "category": "Agent Productivity",
+   "description": "Switches chat replies to a short, dense style for the session, keeping commands, code and warnings intact. Use when the user says \"terse on\", \"less fluff\", \"stop rambling\", \"too wordy\", wants concise answers or fewer tokens, or \"terse off\".",
+   "examples": [
+    "terse on",
+    "Your answers are too long, skip the preamble and the recap"
+   ]
+  },
+  {
+   "name": "test-gap-hunter",
+   "emoji": "🧪",
+   "tagline": "Find the riskiest untested code and write real tests for it",
+   "category": "Testing & Quality",
+   "description": "Finds the riskiest untested code and writes meaningful tests in the project's own framework. Use when the user asks to improve coverage, find untested code, read an lcov report, or add tests first before refactoring a module.",
+   "examples": [
+    "Find test gaps in this project and write tests for the top 3",
+    "Add tests for src/billing"
+   ]
+  },
+  {
+   "name": "threat-modeler",
+   "emoji": "🗺️",
+   "tagline": "Threat-model a feature before it ships: attack surface from code, data-flow diagram, STRIDE threats and abuse-case tests",
+   "category": "Security & Maintenance",
+   "description": "Threat-models a feature or service before it ships: maps the attack surface from code, draws a trust-boundary data-flow diagram, ranks STRIDE threats. Use when asked for a threat model, STRIDE, security design review or what an attacker could do.",
+   "examples": [
+    "Threat model our new file upload feature",
+    "What could an attacker do to this service"
+   ]
+  },
+  {
+   "name": "tiktok-viral-creator",
+   "emoji": "🎵",
+   "tagline": "TikTok ideas, 2-second hooks, shot-by-shot scripts and retention analysis",
+   "category": "Marketing",
+   "description": "Plans and scripts TikTok videos for watch time, with 2-second openers, shot lists, on-screen text and upload schedules. Use when asked for TikTok ideas, scripts or strategy, why viewers swipe away (retention curve), or to grow a TikTok account.",
+   "examples": [
+    "Give me 10 TikTok ideas for my fitness app",
+    "Script a 30s TikTok about this feature"
+   ]
+  },
+  {
+   "name": "ui-taste",
+   "emoji": "💅",
+   "tagline": "Scores your CSS and Tailwind for one-off sizes, near-duplicate colours and off-grid spacing, then consolidates them into tokens",
+   "category": "Frontend",
+   "description": "Polishes a web UI so it looks deliberate, not generic or AI-made, moving font sizes, spacing and near-duplicate colours into tokens. Use when asked to tidy up a UI, make a design consistent, clean up messy CSS or Tailwind, or lint design in CI.",
+   "examples": [
+    "Our app looks amateur, fonts and spacing are all over the place",
+    "This UI screams AI-generated, make it look less generic"
+   ]
+  },
+  {
+   "name": "website-security-check",
+   "emoji": "🔒",
+   "tagline": "Grade a website you own A+ to F on HTTPS, headers, cookies and exposed files, with exact fixes",
+   "category": "Security & Maintenance",
+   "description": "Grades a website you own A+ to F on HTTPS, TLS certificate, security headers (HSTS, CSP), cookies and exposed files like .git, with a shareable grade card and exact server fixes. Use when asked to check a site's security headers or SSL setup.",
+   "examples": [
+    "Check my website's security headers",
+    "Is my site leaking its .git folder"
+   ]
+  },
+  {
+   "name": "youtube-script-writer",
+   "emoji": "🎬",
+   "tagline": "High-retention YouTube and Shorts scripts with hooks, open loops and B-roll cues",
+   "category": "Marketing",
+   "description": "Writes high-retention YouTube and Shorts scripts with hooks, B-roll cues, sponsor reads and CTAs. Use when asked to write or rewrite what they say on camera, a YouTube script, talking points, an intro or sponsor read, or fix where viewers drop off.",
+   "examples": [
+    "Write a 10-minute YouTube script about X",
+    "Turn this blog post into a YouTube Short"
+   ]
+  },
+  {
+   "name": "youtube-seo-optimizer",
+   "emoji": "📺",
+   "tagline": "YouTube titles, thumbnails, descriptions, chapters and channel audits for more views",
+   "category": "Marketing",
+   "description": "Optimizes YouTube videos and channels for search and clicks. Use when asked for YouTube titles, thumbnail ideas, tags, a description with chapters, keyword research, better CTR or search ranking, or a channel audit.",
+   "examples": [
+    "Optimize the title and description for this video",
+    "Audit my YouTube channel"
+   ]
+  }
+ ]
+}
