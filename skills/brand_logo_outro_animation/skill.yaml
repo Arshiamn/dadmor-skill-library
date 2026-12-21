@@ -1,0 +1,22 @@
+name: brand_logo_outro_animation
+title: Brand Logo Outro Animation
+description: Animate a corporate logo outro from the official logo asset with a cinematic treatment and a locked final frame when making a brand video ending.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:42c607d9-eb2b-41c3-87f6-dc6f6d61dada
+  - message:48b009fa-c3e3-4a12-81b6-9a2ce919e482
+  - message:4db4b890-3cb3-4e48-8a51-4ed32d7c38c0
+  - message:563d9989-dc12-4a80-b6d0-ad1f33802e9e
+  - message:1390f9cf-b5a2-4184-a830-f4753241364f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no logo outro ships with an invented mark instead of the official asset, no exact asset version ships with a flat treatment the user has to reject against a cinematic one, no final frame loses the approved eye colour or eye shape when the mark has eyes, and no wrong ending is fixed with an artificial composite patch instead of a clean regeneration. A window with no logo outro is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-17 a corporate outro was generated with an invented round lion logo and the user corrected it by pointing to the official lion SVG uploaded on the site (messages 42c607d9 and 48b009fa). The exact logo redo then came back flat and unprofessional beside the cinematic invented version and the user ordered a rebuild with a proper prompt (message 4db4b890). The cinematic version was approved with one correction, that the eyes stay green in the final frame (message 563d9989). A later attached version got the green eye shape wrong and the user ordered no artificial editing or added patch, a clean regeneration holding the exact eye shape from the frame where the eyes turn green through to the end, delivered standalone and attached to the reel (message 1390f9cf). Skill search found a generic brand identity skill and general video skills, but none that gates a logo outro on the official asset, cinematic treatment around exact geometry, final frame state and clean regeneration over patching, so this narrow skill was added.
+  review_after: 2027-01-17T00:00:00+00:00
+  reviewed_at: 2026-12-18T00:00:00+00:00

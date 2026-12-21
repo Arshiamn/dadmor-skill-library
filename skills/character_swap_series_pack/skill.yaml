@@ -1,0 +1,46 @@
+name: character_swap_series_pack
+title: Character Swap Series Pack
+description: Build mascot character sheets, a swap prompt, episode caption, publish format and transparent story sticker that match the reference form and the account when replacing a character in a short video, including paired characters.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b3d29d4a-703a-466b-8dab-5ff472852704
+  - message:02c91b77-91fd-4ce6-8434-f73077c54b2d
+  - message:daea1544-819b-4c7d-a5e6-461c3cc799ff
+  - message:879b35af-ee0d-4fad-ad04-5d4406947622
+  - message:61132ef3-65d1-46a5-85ff-1fb41a38e32a
+  - message:a26c8676-3c2d-42be-8752-b22b734e6dd6
+  - message:63b35316-99e6-4de2-a1e7-a347f6496f6f
+  - message:7897be1d-a4cd-44f2-9e7d-2aa10e7ed291
+  - message:7c84c296-2979-45f0-8d43-e7563579c15d
+  - message:ebe633ef-8585-4da4-aabb-01c75cc5f23b
+  - message:4369ecb5-9359-4772-8157-95add7e0af80
+  - message:d86989fb-ad92-44dd-ae58-5e4983591506
+  - message:494298b6-90e1-42bb-8e4d-2ab1eaf9fd4b
+  - message:613b83a9-c56b-4cbf-94e2-fe5cb45ed20d
+  - message:d79f123b-09c3-4909-97f4-828d12cee4f9
+  - message:11964e63-b97c-4dc4-a5fd-a61f16e12f6d
+  - message:2608b014-471c-418e-a004-883cca1d1710
+  - message:0fce4829-343e-4f76-9658-a1c4ac92aaa6
+  - message:3a3fa5e5-fbf5-45ee-9872-adec8a402667
+  - message:9d5071bb-3c63-4dc3-92dc-6abf80a26206
+  - message:fc9f76c0-9414-4a00-99e2-67d2e78adb05
+  - message:ec9dd32f-2501-40be-a9c5-7c623656ab2d
+  - message:6a254fec-5cda-4abd-995d-761c4df778b2
+  - message:77ee1366-534d-4a91-bf26-a2524c2d863b
+  - message:a462c525-4192-40de-bd8d-3a4b1e3459f4
+  - message:11d5c443-a535-438d-9d07-2003920bb93c
+  - message:0236d3b8-055b-46dd-b617-a6c59c62a5b8
+  - message:e322ddf6-a99f-449b-a8e1-8f862f76462c
+  - message:50a0c6e1-8fb8-473b-ad6f-9288f5b516ef
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days, no character swap sheet invents a costume or render style instead of matching the reference form, no swap prompt negates the desired form, no overlay or caption is carried into the next episode unasked, no third list of lines repeats a register the user rejected twice, and no source video handed over by the user comes back as an overlay for them to apply. No paired sheet ships with human skin colour on a nonhuman body, unmatched partner outfits or a missing skin code, no caption round needs the user to demand research on similar reels or to ban cheesy lines and an emoji again, and no publish format is recommended that the account cannot use. No caption is written without watching the video, no new character intro leads a caption the user wanted it at the end of, no hashtag list exceeds the stated cap or wastes slots on banned brand tags, and no transparent sticker ships half empty, with a white halo, or from a background removal run that exhausted memory, and no caption pastes back the exact feeling phrase the user named instead of conveying its meaning in fresh words with the tone modifier they asked for. A window with no character swap episode, episode caption or sticker is inconclusive rather than a pass.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-16 overlay lines were first generic and then still not specific to the video, and the user asked for shorter, more distinctive Gen Z trend humour (messages 02c91b77 and daea1544). Pinned comment rounds were then rejected four times in the same Persian literary register before an English aura register was offered (messages 879b35af and 61132ef3). The next episode sheet invented an office outfit instead of the reference egg shaped body, the user corrected the form and then removed an imported low poly style (messages a26c8676 and 63b35316), and mane shape and mane colour each needed their own correction (messages 7897be1d and 7c84c296). An overlay suggestion was also carried into that episode from the previous video and the user removed it (message ebe633ef). Skill search found reference reel cloning and Higgsfield operation skills, but none that gates a mascot swap sheet on reference form, prompt negation checks, per episode text decisions and register change after repeated rejection. A later episode also delivered a transparent overlay and preview instead of the finished edit, and the user handed back the source video and asked for it to be made directly (message 4369ecb5), so this narrow skill was added. On 2026-12-17 the caption failure repeated in a caption only request, with cheesy lines, a banned emoji, research on similar edit reels demanded only after several rejections, a user supplied line to optimise instead, and a trial reel recommendation the 11 follower account could not use (messages d86989fb, 494298b6, 613b83a9, d79f123b, 11964e63 and 2608b014). The same day a partner character sheet shipped with human skin colour on the body, then head and tail problems, then a demand that her outfits match the main character and her skin colour stay locked (messages 0fce4829, 3a3fa5e5 and 9d5071bb). The skill now covers paired sheets with per character skin codes and matched outfits, research before the first caption list, starting from the user line, carrying bans forward, and checking format eligibility. On 2026-12-18 a caption was written before watching the video and the user ordered a rewatch (messages fc9f76c0 and ec9dd32f), a new character intro led the caption until the user moved it to the end under a poet quote (messages 6a254fec and 77ee1366), and fourteen hashtags shipped until the user stated a five tag cap with only relevant trending tags and no brand or meme tags (message a462c525). The same day a peek story sticker was asked for (message 11d5c443), the opaque version went out while transparency was pending (message 0236d3b8), a heavy background removal model exhausted memory, and the transparent file that followed was half empty with a white jagged halo until a tight cropped edge flush fix replaced it. The skill now covers watching first, intro placement, hashtag caps and transparent sticker checks. On 2026-12-20 a pixel loop caption first missed the calm, touch grass feeling the user named (message e322ddf6), then pasted those exact words back until the user said to convey the meaning only and make it a little romantic (message 50a0c6e1), so the skill now separates a supplied caption line from a named feeling to translate into a scene image.
+  review_after: 2027-01-20T00:00:00+00:00
+  reviewed_at: 2026-12-21T00:00:00+00:00
