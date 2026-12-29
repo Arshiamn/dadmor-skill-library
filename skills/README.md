@@ -1,6 +1,6 @@
-# Local skills sync — 2026-12-21
+# Skills index
 
-224 skills that were not present in the five reviewed `.skill` bundles, added as unpacked UTF-8 text files under `skills/<skill-name>/`. Binary assets (images, videos, vendor archives) and one skill containing personal incident details were excluded; see the sync report in the commit history discussion.
+7,519 unpacked skills under `skills/<skill-name>/` (counted 2026-12-29; each folder contains a `SKILL.md`). This file originally listed the first 224 skills synced on 2026-12-21, named below; thousands more were added in later audited batches (see commit history), so the list below is historical, not complete. Browse the `skills/` folder itself for the full current set. Binary assets (images, videos, vendor archives) and one skill containing personal incident details were excluded from the public copy.
 
 - `a11y-fixer`
 - `academic-human-writing`
